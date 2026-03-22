@@ -1,0 +1,26 @@
+# Core NLP & Embeddings
+sentence-transformers
+transformers
+scikit-learn
+
+# Vector Database
+faiss-cpu
+
+# OCR
+pytesseract
+opencv-python
+pillow
+pymupdf
+
+# Data Processing
+numpy
+
+# API (optional)
+fastapi
+uvicorn
+
+# Local LLM communication
+requests
+
+# Environment management
+python-dotenv
